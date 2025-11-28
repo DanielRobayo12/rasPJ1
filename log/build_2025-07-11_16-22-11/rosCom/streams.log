@@ -1,0 +1,38 @@
+[1.075s] Invoking command in '/home/daniel-robayo/rasPJ1/src/rosCom': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/daniel-robayo/rasPJ1/build/rosCom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosCom build --build-base /home/daniel-robayo/rasPJ1/build/rosCom/build install --record /home/daniel-robayo/rasPJ1/build/rosCom/install.log --single-version-externally-managed install_data
+[1.282s] running egg_info
+[1.296s] writing ../../build/rosCom/rosCom.egg-info/PKG-INFO
+[1.296s] writing dependency_links to ../../build/rosCom/rosCom.egg-info/dependency_links.txt
+[1.296s] writing entry points to ../../build/rosCom/rosCom.egg-info/entry_points.txt
+[1.296s] writing requirements to ../../build/rosCom/rosCom.egg-info/requires.txt
+[1.296s] writing top-level names to ../../build/rosCom/rosCom.egg-info/top_level.txt
+[1.326s] reading manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+[1.327s] writing manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+[1.327s] running build
+[1.327s] running build_py
+[1.327s] copying rosCom/fs1.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+[1.328s] copying rosCom/connect.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+[1.328s] running install
+[1.334s] running install_lib
+[1.349s] copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/fs1.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+[1.349s] copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/connect.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+[1.350s] byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/fs1.py to fs1.cpython-312.pyc
+[1.351s] byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/connect.py to connect.cpython-312.pyc
+[1.351s] running install_data
+[1.351s] running install_egg_info
+[1.367s] removing '/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom-0.0.0-py3.12.egg-info' (and everything under it)
+[1.367s] Copying ../../build/rosCom/rosCom.egg-info to /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom-0.0.0-py3.12.egg-info
+[1.368s] running install_scripts
+[1.475s] Installing connect script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing finger1 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing finger2 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing finger3 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing finger4 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing finger5 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing fs1 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing fs2 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing fs3 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing fs4 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing fs5 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.475s] Installing transmitter script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[1.476s] writing list of installed files to '/home/daniel-robayo/rasPJ1/build/rosCom/install.log'
+[1.503s] Invoked command in '/home/daniel-robayo/rasPJ1/src/rosCom' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/daniel-robayo/rasPJ1/build/rosCom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosCom build --build-base /home/daniel-robayo/rasPJ1/build/rosCom/build install --record /home/daniel-robayo/rasPJ1/build/rosCom/install.log --single-version-externally-managed install_data

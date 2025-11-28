@@ -1,0 +1,29 @@
+[0.516s] Invoking command in '/home/daniel-robayo/rasPJ1/src/rosCom': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/daniel-robayo/rasPJ1/build/rosCom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosCom build --build-base /home/daniel-robayo/rasPJ1/build/rosCom/build install --record /home/daniel-robayo/rasPJ1/build/rosCom/install.log --single-version-externally-managed install_data
+[0.689s] running egg_info
+[0.700s] writing ../../build/rosCom/rosCom.egg-info/PKG-INFO
+[0.701s] writing dependency_links to ../../build/rosCom/rosCom.egg-info/dependency_links.txt
+[0.701s] writing entry points to ../../build/rosCom/rosCom.egg-info/entry_points.txt
+[0.701s] writing requirements to ../../build/rosCom/rosCom.egg-info/requires.txt
+[0.701s] writing top-level names to ../../build/rosCom/rosCom.egg-info/top_level.txt
+[0.725s] reading manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+[0.726s] writing manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+[0.726s] running build
+[0.726s] running build_py
+[0.726s] copying rosCom/finger2.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+[0.726s] copying rosCom/finger1.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+[0.726s] running install
+[0.731s] running install_lib
+[0.743s] copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/finger2.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+[0.743s] copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/finger1.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+[0.743s] byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/finger2.py to finger2.cpython-312.pyc
+[0.743s] byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/finger1.py to finger1.cpython-312.pyc
+[0.744s] running install_data
+[0.744s] running install_egg_info
+[0.757s] removing '/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom-0.0.0-py3.12.egg-info' (and everything under it)
+[0.757s] Copying ../../build/rosCom/rosCom.egg-info to /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom-0.0.0-py3.12.egg-info
+[0.757s] running install_scripts
+[0.839s] Installing finger1 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[0.839s] Installing finger2 script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[0.839s] Installing transmitter script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+[0.839s] writing list of installed files to '/home/daniel-robayo/rasPJ1/build/rosCom/install.log'
+[0.858s] Invoked command in '/home/daniel-robayo/rasPJ1/src/rosCom' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/daniel-robayo/rasPJ1/build/rosCom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosCom build --build-base /home/daniel-robayo/rasPJ1/build/rosCom/build install --record /home/daniel-robayo/rasPJ1/build/rosCom/install.log --single-version-externally-managed install_data

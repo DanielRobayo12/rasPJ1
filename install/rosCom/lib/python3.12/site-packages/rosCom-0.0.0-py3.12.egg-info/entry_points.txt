@@ -1,0 +1,13 @@
+[console_scripts]
+connect = rosCom.connect:main
+finger1 = rosCom.finger1:main
+finger2 = rosCom.finger2:main
+finger3 = rosCom.finger3:main
+finger4 = rosCom.finger4:main
+finger5 = rosCom.finger5:main
+fs1 = rosCom.fs1:main
+fs2 = rosCom.fs2:main
+fs3 = rosCom.fs3:main
+fs4 = rosCom.fs4:main
+fs5 = rosCom.fs5:main
+transmitter = rosCom.transmitter:main

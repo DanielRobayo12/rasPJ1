@@ -1,0 +1,38 @@
+running egg_info
+creating ../../build/rosCom/rosCom.egg-info
+writing ../../build/rosCom/rosCom.egg-info/PKG-INFO
+writing dependency_links to ../../build/rosCom/rosCom.egg-info/dependency_links.txt
+writing entry points to ../../build/rosCom/rosCom.egg-info/entry_points.txt
+writing requirements to ../../build/rosCom/rosCom.egg-info/requires.txt
+writing top-level names to ../../build/rosCom/rosCom.egg-info/top_level.txt
+writing manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+reading manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+writing manifest file '../../build/rosCom/rosCom.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/daniel-robayo/rasPJ1/build/rosCom/build
+creating /home/daniel-robayo/rasPJ1/build/rosCom/build/lib
+creating /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+copying rosCom/__init__.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+copying rosCom/reciber.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+copying rosCom/transmitter.py -> /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom
+running install
+running install_lib
+creating /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/__init__.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/reciber.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+copying /home/daniel-robayo/rasPJ1/build/rosCom/build/lib/rosCom/transmitter.py -> /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom
+byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/reciber.py to reciber.cpython-312.pyc
+byte-compiling /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom/transmitter.py to transmitter.cpython-312.pyc
+running install_data
+creating /home/daniel-robayo/rasPJ1/install/rosCom/share/ament_index
+creating /home/daniel-robayo/rasPJ1/install/rosCom/share/ament_index/resource_index
+creating /home/daniel-robayo/rasPJ1/install/rosCom/share/ament_index/resource_index/packages
+copying resource/rosCom -> /home/daniel-robayo/rasPJ1/install/rosCom/share/ament_index/resource_index/packages
+copying package.xml -> /home/daniel-robayo/rasPJ1/install/rosCom/share/rosCom
+running install_egg_info
+Copying ../../build/rosCom/rosCom.egg-info to /home/daniel-robayo/rasPJ1/install/rosCom/lib/python3.12/site-packages/rosCom-0.0.0-py3.12.egg-info
+running install_scripts
+Installing transmitter script to /home/daniel-robayo/rasPJ1/install/rosCom/lib/rosCom
+writing list of installed files to '/home/daniel-robayo/rasPJ1/build/rosCom/install.log'
